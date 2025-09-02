@@ -17,38 +17,38 @@
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
                     <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                        <a class="nav-link active" aria-current="page" href="#home">Home</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#">About</a>
+                        <a class="nav-link" href="#about">About</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#">Work</a>
+                        <a class="nav-link" href="#work">Work</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#">Contact</a>
+                        <a class="nav-link" href="#contact">Contact</a>
                     </li>
              </ul>
             </div>
         </div>
     </nav>
     <section id="home" class="home container">
-        <div class="row d-flex align-items-center">
-            <div class="col-8">
+        <div class="row d-flex align-items-center flex-md-row flex-coulumn-reverse">
+            <div class="col-12 col-md-8">
                 <h3 class="fw-semibold">Hi! I'm</h3>
                 <h1 class="fw-bold">Josua Ekklesia Lokeswara</h1>
                 <h4>A Software Engineer based in Indonesia</h4>
                 <a class="btn button" href="resume.pdf" download>Resume</a>
                 <a class="btn button" href="digital-portofolio.pdf" download>Digital Portofolio</a>
             </div>
-            <div class="col-4">
+            <div class="col-12 col-md-4 d-flex justify-content-md-end justify-content-center">
                 <img src="images/self-image.jpg" alt="portrait" class="img-fluid rounded-circle">
             </div>
         </div>
-        <div class="arrow w-100 d-flex align-items-center flex-column mt-5">
-            <a class="text-decoration-none text-dark" href="#about">More Info</a>
+        <a class="text-decoration-none arrow w-100 d-flex align-items-center flex-column mt-5" href="#about">
+            <div class=" text-dark" >More Info</div>
             <img id="arrow" class="mt-2" src="images/arrow.svg" alt="arrow icon">
-        </div>
+        </a>
     </section>
     <section id="about" class="about container">
         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt tenetur id consequatur? Totam neque minus inventore, aliquam laudantium accusamus optio minima culpa mollitia quaerat quod at excepturi voluptate quis! Eligendi.</p>
@@ -81,11 +81,11 @@
 
     <section id="work" class="work container">
         <div class="row d-flex align-items-center gap-5">
-            <div class="col">
+            <div class="col-12 col-5">
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, iste. Natus a exercitationem, perspiciatis laborum incidunt ad quaerat non, atque nulla neque reiciendis consectetur odit vitae quos repellat cupiditate eaque deserunt illum architecto aliquid accusantium praesentium! Inventore a dolorem obcaecati, perferendis adipisci, dicta reiciendis fugit praesentium quod possimus expedita delectus!</p>
 
             </div>
-            <div class="col work-img" >
+            <div class="col-12 col-6 work-img" >
                 <div id="work-1" class="work-img-item">
                     <img src="images/simpoint.png" alt="work-1">
                 </div>
@@ -102,25 +102,25 @@
     
     <section id="contact" class="contact container">
         <div class="row d-flex align-items-center gap-5">
-            <div class="col contact-img">
+            <div class="col-12 col-lg-6 contact-img">
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus quod inventore hic culpa expedita cupiditate magni nostrum impedit, nisi sed?</p>
                 <div class="row contact-img-item">
                     <div class="col d-flex align-items-center">
-                        <img class="mb-0" src="images/instagram.webp" alt="Instagram Icon">
-                        <p>@joshua.ekklesia</p>
+                        <img class="mb-0 w-25" src="images/instagram.webp" alt="Instagram Icon">
+                        <p class="mb-0 ms-2">@joshua.ekklesia</p>
                     </div>
                     <div class="col d-flex align-items-center">
-                        <img class="mb-0" src="images/linkedin-dark.png" alt="LinkedIn Icon">
-                        <p>Joshua EL</p>
+                        <img class="mb-0 w-25" src="images/linkedin-dark.png" alt="LinkedIn Icon">
+                        <p class="mb-0 ms-2">Joshua EL</p>
                     </div>
                     <div class="col d-flex align-items-center">
-                        <img class="mb-0" src="images/github.png" alt="Github Icon">
-                        <p>Josua EL</p>
+                        <img class="mb-0 w-25" src="images/github.png" alt="Github Icon">
+                        <p class="mb-0 ms-2">Josua EL</p>
                     </div>
                 </div>
                 
             </div>
-            <div class="col">
+            <div class="col-12 col-lg-5">
                 <form class="contact-form" onsubmit="onFormsubmit(event)">
                     <div class="mb-3">
                         <label for="inp_email" class="form-label">Email address</label>
