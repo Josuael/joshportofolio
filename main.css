@@ -129,6 +129,30 @@ section::before {
     width: 100%;
 }
 
+.contact-img-item img {
+    width: 24px;
+    height: 24px;
+    margin-right: 8px;
+    object-fit: contain;
+}
+
+.contact {
+    padding-bottom: 128px;
+}
+
+.contact::before {
+    content: 'Contact';
+}
+
+.contact-form {
+    border: 1px solid black;
+    padding: 64px 32px;
+}
+
+.form-label {
+    font-weight: 650;
+}
+
 @keyframes upDown{
     0% {
         transform: translateY(0);
